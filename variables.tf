@@ -39,7 +39,7 @@ variable "instance_name"
 {
   description ="Name tag for the Jenkins EC2 instance"
   type = string
-  default = "workshop-jenkins
+  default = "workshop-jenkins"
 }
 # -------------------------Jenkins file variables-------------------
 variable "fileName" { type = string }
