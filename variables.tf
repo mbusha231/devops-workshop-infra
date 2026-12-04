@@ -35,8 +35,7 @@ variable "ingress_rules" {
   nullable = false
 }
 
-variable "instance_name"
-{
+variable "instance_name" {
   description ="Name tag for the Jenkins EC2 instance"
   type = string
   default = "workshop-jenkins"
